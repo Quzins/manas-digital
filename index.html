@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Манас в эпоху цифровизации</title>
+<meta name="description" content="Как эпос «Манас» живёт в цифровую эпоху: оцифровка рукописей, видеоархивы, 3D-музей, игры, анимация и веб-аналитика.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#top"><span>&gt;</span> манас.digital</a>
+    <nav>
+      <a href="#intro">Старт</a>
+      <a href="#projects">Проекты</a>
+      <a href="#balance">Плюсы и риски</a>
+      <a href="#outro">Вывод</a>
+      <a href="#sources">Источники</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label">// проект по манасоведению</p>
+        <h1>Манас <em>в эпоху</em> цифровизации</h1>
+        <p class="lead">Раньше эпос жил в голосе манасчы и в рукописях. Теперь у него появилась ещё одна среда: базы данных, видеоархивы, 3D-модели, игры и анимация. Разберёмся, что уже сделано и что это значит для эпоса.</p>
+        <a class="btn" href="#projects">Смотреть проекты</a>
+      </div>
+      <div class="term" aria-hidden="true">
+        <div class="term-top"><i></i><i></i><i></i><span>manas.sh</span></div>
+        <pre><span class="dim">$</span> epos --lines
+<span class="ok">≈ 500 000</span> <span class="dim">строк в самой длинной записи</span>
+
+<span class="dim">$</span> unesco --year
+<span class="ok">2013</span> <span class="dim">включён в список наследия</span>
+
+<span class="dim">$</span> manuscripts --digitize
+<span class="ok">30+</span> <span class="dim">вариантов в фонде НАН КР</span>
+<span class="cur">_</span></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" class="sec">
+    <div class="wrap narrow">
+      <p class="label">// 01 · исходная точка</p>
+      <h2>Что оцифровываем</h2>
+      <p>«Манас» — героический эпос кыргызов о богатыре, который объединил народ. По объёму он рекордный: самая длинная записанная версия насчитывает порядка пятисот тысяч строк, а это примерно в 20 раз больше «Илиады» и «Одиссеи» вместе.</p>
+      <p>В 2013 году эпос включили в список нематериального культурного наследия ЮНЕСКО. Но такое наследие хрупкое: оно держится на сказителях и на рукописях, которые нужно хранить и изучать. Именно здесь цифровые технологии приносят самую очевидную пользу.</p>
+    </div>
+  </section>
+
+  <section id="projects" class="sec alt">
+    <div class="wrap">
+      <p class="label">// 02 · карта проектов</p>
+      <h2>Что уже есть в цифре</h2>
+      <p class="sub">Выбери категорию, чтобы отфильтровать проекты.</p>
+
+      <div class="filters" role="tablist" aria-label="Категории">
+        <button class="chip active" data-f="all">Все</button>
+        <button class="chip" data-f="archive">Архивы</button>
+        <button class="chip" data-f="museum">3D и музеи</button>
+        <button class="chip" data-f="game">Игры</button>
+        <button class="chip" data-f="anim">Анимация</button>
+        <button class="chip" data-f="science">Наука</button>
+      </div>
+
+      <div class="grid" id="grid">
+        <article class="card" data-c="archive">
+          <span class="tag">архив</span>
+          <h3>Рукописи в фонде Академии наук</h3>
+          <p>В Национальной академии наук Кыргызстана хранится больше тридцати вариантов «Манаса». Президент страны отдельно отметил, что оцифровка и публикация этих рукописей заслуживает поддержки. Среди них хранится и рукопись, связанная с вариантом сказителя Сагымбая Орозбакова.</p>
+        </article>
+        <article class="card" data-c="archive">
+          <span class="tag">архив</span>
+          <h3>Видеозаписи исполнений манасчы</h3>
+          <p>В Цифровом архиве культурного наследия Open Society Archives есть аудио- и видеозаписи, где манасчы исполняют эпизоды эпоса. Записи сделали в Бишкеке в 2017–2018 годах, их можно найти в цифровом репозитории.</p>
+        </article>
+        <article class="card" data-c="museum">
+          <span class="tag">3D</span>
+          <h3>Цифровой двойник музея эпоса</h3>
+          <p>В Бишкеке представили виртуальную копию музея «Манас». Благодаря 3D-туру экспонаты может осмотреть турист или кыргызстанец, живущий за границей, не выходя из дома.</p>
+        </article>
+        <article class="card" data-c="game">
+          <span class="tag">игра</span>
+          <h3>«Манас код»</h3>
+          <p>Браузерная семейная игра для подростков и родителей (12+). Она знакомит с ключевыми эпизодами жизни Манаса и работает на кыргызском и русском. Проект выпустили при поддержке ЮНИСЕФ вместе со студией «Гонзо дизайн».</p>
+        </article>
+        <article class="card" data-c="anim">
+          <span class="tag">анимация</span>
+          <h3>Мультсериал студии «Тентек»</h3>
+          <p>Молодая студия сделала мультсериал о Манасе с юмором и современным визуальным стилем. При работе авторы консультировались с манасчы и театром «Манас».</p>
+        </article>
+        <article class="card" data-c="science">
+          <span class="tag">наука</span>
+          <h3>Веб-аналитика интереса к эпосу</h3>
+          <p>Учёные Ошского государственного университета изучают цифровое присутствие «Манаса» с помощью Google Trends и Google Books Ngram Viewer: как менялись поисковые запросы и упоминания в книгах.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="balance" class="sec">
+    <div class="wrap">
+      <p class="label">// 03 · анализ</p>
+      <h2>Плюсы и риски</h2>
+      <p class="sub">Это выводы автора проекта на основе рассмотренных примеров.</p>
+
+      <div class="tabs">
+        <button class="tab active" data-t="pro">Возможности</button>
+        <button class="tab" data-t="con">Риски</button>
+      </div>
+
+      <div class="panel show" id="pro">
+        <ul>
+          <li><b>Сохранность.</b> Копия рукописи или записи переживёт износ бумаги и плёнки.</li>
+          <li><b>Доступность.</b> Исследователь, студент или турист получает материалы из любой точки мира.</li>
+          <li><b>Интерес молодёжи.</b> Игры и анимация говорят с поколением, которое учится через экран.</li>
+          <li><b>Данные для науки.</b> Оцифрованные тексты можно сравнивать, искать и анализировать.</li>
+        </ul>
+      </div>
+      <div class="panel" id="con">
+        <ul>
+          <li><b>Упрощение образа.</b> В игре или мультфильме герой может потерять глубину, которая есть в эпосе.</li>
+          <li><b>Потеря живого исполнения.</b> Запись не заменяет момент, когда манасчы поёт перед слушателями.</li>
+          <li><b>Качество и достоверность.</b> Вариантов много, и важно показывать, из какого именно взят текст.</li>
+          <li><b>Долговечность форматов.</b> Цифровые файлы и платформы тоже нужно обслуживать и обновлять.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="outro" class="sec alt">
+    <div class="wrap narrow">
+      <p class="label">// 04 · вывод</p>
+      <h2>Что в итоге</h2>
+      <p>Цифровизация не подменяет эпос, а добавляет к нему новые каналы. Архивы и рукописи отвечают за сохранность, музеи и игры за интерес, а наука за понимание. Главное правило такое: цифровая версия должна вести к живой традиции, а не вытеснять её.</p>
+    </div>
+  </section>
+
+  <section id="sources" class="sec">
+    <div class="wrap narrow">
+      <p class="label">// источники</p>
+      <h2>Использованные материалы</h2>
+      <ol class="src">
+        <li><a href="https://www.wipo.int/ru/web/traditional-knowledge/w/news/2021/news_0013" target="_blank" rel="noopener">ВОИС: об эпосе «Манас» и традиции исполнения</a></li>
+        <li><a href="https://kaktus.media/doc/514034_sadyr_japarov_pozdravil_kyrgyzstancev_s_dnem_eposa_manas.html" target="_blank" rel="noopener">Kaktus.media: поздравление президента ко Дню эпоса «Манас»</a></li>
+        <li><a href="https://www.cabinet.ox.ac.uk/node/10612" target="_blank" rel="noopener">Oxford Cabinet: рукопись варианта Орозбакова</a></li>
+        <li><a href="https://catalog-legacy.osaarchivum.org/catalog/O8pZgyZa" target="_blank" rel="noopener">Open Society Archives: эпизоды эпоса «Манас» (цифровой архив)</a></li>
+        <li><a href="https://www.weproject.media/articles/detail/v-bishkeke-predstavili-tsifrovogo-dvoynika-muzeya-eposa-manas/" target="_blank" rel="noopener">WE project: цифровой двойник музея эпоса «Манас»</a></li>
+        <li><a href="https://kaktus.media/doc/531484_manas_kod._vyshla_igra_dlia_vsey_semi_o_jizni_manasa.html" target="_blank" rel="noopener">Kaktus.media: игра «Манас код»</a></li>
+        <li><a href="https://24.kg/obschestvo/258001_serial_omanase_kak_sozdateli_multfilma_kyirgyizstantsev_hotyat_obyedinit/" target="_blank" rel="noopener">24.kg: мультсериал о Манасе</a></li>
+        <li><a href="https://journal.oshsu.kg/index.php/vestnik/article/download/4347/2254/10243" target="_blank" rel="noopener">Вестник ОшГУ: цифровое присутствие эпоса «Манас»</a></li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Проект по дисциплине «Манасоведение»</p>
+  <p class="by">Автор: Насыров Рустам Теймурович</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
